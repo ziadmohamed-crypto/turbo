@@ -1,0 +1,55 @@
+body {
+    font-family:'Arial';
+    
+    background: url('my\ photo.jpg');
+    background-size: cover ;
+    background-position: center;
+    background-attachment: fixed;
+    display: flex;
+    justify-content: center;
+    align-items: left;
+}
+
+.login-box {
+    background: rgba(237, 233, 233, 0.1);
+    
+    padding:100px;
+    border-radius: 30px;
+    width: 400px;
+    text-align:center;
+    color: rgb(228, 224, 224);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.input-group {
+    text-align: left;
+    margin-bottom:20px;
+   
+}
+
+.input-group label {
+    font-size:15px;
+    margin-bottom:10px;
+    font-weight:Bold;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 10px;
+    background: rgba(243, 235, 235, 0.9);
+   
+    border-radius:10px;
+    box-sizlogin-btn {
+    width: 100%;
+    padding: 12px;
+    background-color: #09c1fe;
+    border: none;
+    color: white;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-top: 10px;
+}
+
